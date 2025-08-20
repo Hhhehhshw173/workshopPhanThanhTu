@@ -1,4 +1,4 @@
----
+ ---
 title : "Create VPC and Subnet"
 date :  "2025-08-12T00:00:00+07:00"
 weight : 1 
@@ -25,6 +25,3 @@ pre : " <b> 2.1 </b> "
 
 ![](/images/3.connect/aws2.png)
   
-### Contents
-  - [Create VPC and EC2](2.1.1-createvpc/)
-  - [Create IAM Role](2.1.2-createpublicsubnet/)

@@ -1,17 +1,17 @@
 [
 {
 	"uri": "//localhost:1313/4-s3log/4.1-updateiamrole/",
-	"title": "Create AMAZON EFS",
+	"title": "Create  VPN connections",
 	"tags": [],
 	"description": "",
-	"content": " Search for and select EFS -\u0026gt; Create file system Name it Workshop-EFS Select your Workshop VPC: Workshop-VPC Click Customize Step 1: File system type: select Regional Transition into IA: select 30 days Transition into Archive: select None Throughput mode: select Bursting Click Next Step 2: Network Access:\nSelect VPC: Workshop-VPC Create Mount Target for ap-southeast-1a with corresponding subnet Attach Security Group allowing port 2049 Step 3: File system policy: keep default and click Next\nStep 4: Review and Create: review settings and click Create file system\n"
+	"content": " At The PVC → Share Site to - Site VPN connections → Create VPN connection. At the Name Tag WorkShop\nAt the Virtual private type vgw-Da2e741dad32DEb99\nAt the Customer gateway IDvgw-Da2e741dad32DEb99 At The Create VPN connection\n"
 },
 {
 	"uri": "//localhost:1313/2-prerequiste/2.1-createec2/",
 	"title": "Create VPC and Subnet",
 	"tags": [],
 	"description": "",
-	"content": "1. Tạo VPC Vào AWS Console → Tìm VPC → Create VPC. Chọn VPC only. chọn VPC chọn create VPC Chọn VPC only Đặt tên là workshop điền IPv4 10.0.0.0/16 chọn Create VPC Contents Create VPC and EC2 Create IAM Role "
+	"content": "1. Tạo VPC Vào AWS Console → Tìm VPC → Create VPC. Chọn VPC only. chọn VPC chọn create VPC Chọn VPC only Đặt tên là workshop điền IPv4 10.0.0.0/16 chọn Create VPC "
 },
 {
 	"uri": "//localhost:1313/1-introduce/",
@@ -25,21 +25,21 @@
 	"title": "Session Management",
 	"tags": [],
 	"description": "",
-	"content": "File Server Migration with Storage Gateway and EFS Overview In this lab, we will migrate data from a traditional on-premises file server to the AWS cloud platform using AWS Storage Gateway combined with Amazon EFS and Amazon S3. This approach leverages cloud benefits such as flexible scalability, high security, and easy data management.\nYou will learn how to:\nDeploy and configure AWS Storage Gateway as a File Gateway. Create and configure Amazon EFS to store network file system data. Connect on-premises servers or EC2 instances to the Storage Gateway via NFS/SMB protocols. Automatically synchronize data between on-premises and AWS S3/EFS. Test and monitor the data synchronization process. Lab Objectives Understand the architecture and operation of Storage Gateway and EFS. Practice configuring the AWS environment suitable for file server migration. Ensure safe and efficient data synchronization from on-premises to the cloud. Apply monitoring and management techniques using CloudWatch. Contents Introduction Lab Environment Preparation Create AWS Storage Gateway Create Amazon EFS and S3 Mount File Share on On-premises Machine and Test Synchronization Testing Clean Up Resources "
+	"content": "Hybrid Cloud Architecture với AWS Outposts Overview In this lab, we will migrate data from a traditional on-premises file server to the AWS cloud platform using AWS Storage Gateway combined with Amazon EFS and Amazon S3. This approach leverages cloud benefits such as flexible scalability, high security, and easy data management.\nYou will learn how to:\nDeploy and configure AWS Storage Gateway as a File Gateway. Create and configure Amazon EFS to store network file system data. Connect on-premises servers or EC2 instances to the Storage Gateway via NFS/SMB protocols. Automatically synchronize data between on-premises and AWS S3/EFS. Test and monitor the data synchronization process. Lab Objectives Understand the architecture and operation of Storage Gateway and EFS. Practice configuring the AWS environment suitable for file server migration. Ensure safe and efficient data synchronization from on-premises to the cloud. Apply monitoring and management techniques using CloudWatch. Contents Introduction Lab Environment Preparation Create AWS Storage Gateway Create Amazon EFS and S3 Mount File Share on On-premises Machine and Test Synchronization Testing Clean Up Resources "
 },
 {
 	"uri": "//localhost:1313/4-s3log/4.2-creates3bucket/",
-	"title": "Create S3 Bucket",
+	"title": "Create Direct",
 	"tags": [],
 	"description": "",
-	"content": "1. Create S3 Bucket Go to AWS Management Console → S3 → Create bucket.\nConfiguration:\nBucket name: workshop-s3-gateway\n(This name must match the Storage Gateway configuration later.)\nAWS Region: Asia Pacific (Singapore) ap-southeast-1 (same region as Storage Gateway).\nBucket type: select General purpose.\nObject Ownership: select Bucket owner enforced (ACLs disabled).\nBlock Public Access: Enable Block all public access (recommended for security).\nVersioning: select Disable (unless you want to keep multiple versions).\nBucket Key: select Enable.\nClick Create bucket.\n2. Create File Share Go back to Storage Gateway → select the gateway Workshop-S3-Gateway. Select WS-SG then click Create file share.\nGateway: WS-SG\nAmazon S3 bucket: select workshop-s3-gateway.\nAccess protocol: choose NFS or SMB (for Windows, choose SMB).\nClick Create file share.\n"
+	"content": " At The AWS console → Share Direct Connection Console. Click Create a connection Click next ClickCreate\n10GBPS CDC Hume,canberra AARnet NeXTDC 52, Sydney, AUS AARnet Next Click Create "
 },
 {
 	"uri": "//localhost:1313/2-prerequiste/2.2-createiamrole/",
 	"title": "Create Subnet",
 	"tags": [],
 	"description": "",
-	"content": " Chọn Subnets. chọn Create subnet chọn VPC chọn create VPC Chọn VPC only Đặt tên là workshop điền IPv4 10.0.0.0/16 chọn Create VPC Content Create VPC and EC2 Create IAM Role "
+	"content": " Click Subnets. ClickCreate subnet ClickVPC Click create VPC 1.Click VPC only Đặt tên là workshop 2. Click IPv4 10.0.0.0/16 3. ClickCreate VPC\nContent Create VPC and EC2 Create IAM Role "
 },
 {
 	"uri": "//localhost:1313/2-prerequiste/",
@@ -50,17 +50,17 @@
 },
 {
 	"uri": "//localhost:1313/3-accessibilitytoinstances/",
-	"title": "Create AWS Storage Gateway",
+	"title": "Create Route table",
 	"tags": [],
 	"description": "",
-	"content": " Go to AWS Storage Gateway → Create gateway. Name it: WS-SG\nChoose:\nGateway type: Amazon S3 File Gateway Host platform: Amazon EC2 or on-premises VM. Select the VPC/Subnet same as EFS and S3. Get the Activation Key → Activate Gateway. Connect to AWS Gateway connection options: Choose IP address.\nEndpoint options: select Publicly accessible to allow Storage Gateway to communicate with AWS over the internet.\nClick Next to proceed to the next step.\nIn the next step, review and select Activate gateway. Step 4: Configure gateway For CloudWatch log group, select Create a new log group. For CloudWatch alarms, select Create Storage Gateway\u0026rsquo;s recommended alarms. Click Configure. "
+	"content": "1. Tạo Route Vào AWS Console → Tìm Route → Create Route. Chọn Route. chọn Route table chọn create Route Chọn Route Đặt tên là workshop điền VPC chọn Create Route "
 },
 {
 	"uri": "//localhost:1313/4-s3log/",
-	"title": "Create Amazon EFS and Amazon S3 Bucket",
+	"title": "Create VPN connections and Direct",
 	"tags": [],
 	"description": "",
-	"content": "Contents: Create AMAZON EFS Create S3 Bucket "
+	"content": "Contents: Create VPN connections Create Direct "
 },
 {
 	"uri": "//localhost:1313/5-portfwd/",

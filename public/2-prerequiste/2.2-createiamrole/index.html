@@ -12,21 +12,21 @@
     <title>Create Subnet :: AWS System Manager</title>
 
     
-    <link href="/css/nucleus.css?1755071919" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1755071919" rel="stylesheet">
-    <link href="/css/hybrid.css?1755071919" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1755071919" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1755071919" rel="stylesheet">
-    <link href="/css/auto-complete.css?1755071919" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1755071919" rel="stylesheet">
-    <link href="/css/theme.css?1755071919" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1755071919" rel="stylesheet">
+    <link href="/css/nucleus.css?1755673316" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1755673316" rel="stylesheet">
+    <link href="/css/hybrid.css?1755673316" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1755673316" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1755673316" rel="stylesheet">
+    <link href="/css/auto-complete.css?1755673316" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1755673316" rel="stylesheet">
+    <link href="/css/theme.css?1755673316" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1755673316" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1755071919" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1755673316" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1755071919"></script>
+    <script src="/js/jquery-3.3.1.min.js?1755673316"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1755071919"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1755071919"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1755673316"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1755673316"></script>
 <script type="text/javascript">
     
         var baseurl = "\/\/localhost:1313\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1755071919"></script>
+<script type="text/javascript" src="/js/search.js?1755673316"></script>
 
     
   </div>
@@ -202,13 +202,13 @@
  
   
     
-    <li data-nav-id="/3-accessibilitytoinstances/" title="Create AWS Storage Gateway" class="dd-item 
+    <li data-nav-id="/3-accessibilitytoinstances/" title="Create Route table" class="dd-item 
         
         
         
         ">
       <a href="/3-accessibilitytoinstances/">
-           <b> 3. </b> Create AWS Storage Gateway
+           <b> 3. </b> Create Route table
           
             <i class="fas fa-check read-icon"></i>
           
@@ -228,13 +228,13 @@
  
   
     
-    <li data-nav-id="/4-s3log/" title="Create Amazon EFS and Amazon S3 Bucket" class="dd-item 
+    <li data-nav-id="/4-s3log/" title="Create VPN connections and Direct" class="dd-item 
         
         
         
         ">
       <a href="/4-s3log/">
-           <b> 4. </b> Create Amazon EFS and Amazon S3 Bucket
+           <b> 4. </b> Create VPN connections and Direct
           
             <i class="fas fa-check read-icon"></i>
           
@@ -259,13 +259,13 @@
  
   
     
-    <li data-nav-id="/4-s3log/4.1-updateiamrole/" title="Create AMAZON EFS" class="dd-item 
+    <li data-nav-id="/4-s3log/4.1-updateiamrole/" title="Create  VPN connections" class="dd-item 
         
         
         
         ">
       <a href="/4-s3log/4.1-updateiamrole/">
-           <b> 4.1 </b> Create AMAZON EFS
+           <b> 4.1 </b> Create  VPN connections
           
             <i class="fas fa-check read-icon"></i>
           
@@ -287,13 +287,13 @@
  
   
     
-    <li data-nav-id="/4-s3log/4.2-creates3bucket/" title="Create S3 Bucket" class="dd-item 
+    <li data-nav-id="/4-s3log/4.2-creates3bucket/" title="Create Direct" class="dd-item 
         
         
         
         ">
       <a href="/4-s3log/4.2-creates3bucket/">
-           <b> 4.2 </b> Create S3 Bucket
+           <b> 4.2 </b> Create Direct
           
             <i class="fas fa-check read-icon"></i>
           
@@ -579,20 +579,18 @@
 
 
 	<ol>
-<li>Chọn <strong>Subnets</strong>.</li>
-<li>chọn <strong>Create subnet</strong></li>
+<li>Click <strong>Subnets</strong>.</li>
+<li>Click<strong>Create subnet</strong></li>
 </ol>
 <p><img src="/images/3.connect/aws3.png" alt=""></p>
 <ol>
-<li>chọn <strong>VPC</strong></li>
-<li>chọn <strong>create VPC</strong></li>
+<li>Click<strong>VPC</strong></li>
+<li>Click <strong>create VPC</strong></li>
 </ol>
 <p><img src="/images/3.connect/aws1.png" alt=""></p>
-<ol>
-<li>Chọn <strong>VPC only</strong> Đặt tên là <strong>workshop</strong></li>
-<li>điền IPv4 <strong>10.0.0.0/16</strong></li>
-<li>chọn <strong>Create VPC</strong></li>
-</ol>
+<p>1.Click <strong>VPC only</strong> Đặt tên là <strong>workshop</strong>
+2. Click IPv4 <strong>10.0.0.0/16</strong>
+3. Click<strong>Create VPC</strong></p>
 <p><img src="/images/3.connect/aws2.png" alt=""></p>
 <h3 id="content">Content</h3>
 <ul>
@@ -837,7 +835,7 @@
 			<a class="nav nav-prev" href="/2-prerequiste/2.1-createec2/" title="Create VPC and Subnet"> <i class="fa fa-chevron-left"></i></a>
 		
 		
-			<a class="nav nav-next" href="/3-accessibilitytoinstances/" title="Create AWS Storage Gateway" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+			<a class="nav nav-next" href="/3-accessibilitytoinstances/" title="Create Route table" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
 		
 	
     </div>
@@ -847,19 +845,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1755071919"></script>
-    <script src="/js/perfect-scrollbar.min.js?1755071919"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1755071919"></script>
-    <script src="/js/jquery.sticky.js?1755071919"></script>
-    <script src="/js/featherlight.min.js?1755071919"></script>
-    <script src="/js/highlight.pack.js?1755071919"></script>
+    <script src="/js/clipboard.min.js?1755673316"></script>
+    <script src="/js/perfect-scrollbar.min.js?1755673316"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1755673316"></script>
+    <script src="/js/jquery.sticky.js?1755673316"></script>
+    <script src="/js/featherlight.min.js?1755673316"></script>
+    <script src="/js/highlight.pack.js?1755673316"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1755071919"></script>
-    <script src="/js/learn.js?1755071919"></script>
-    <script src="/js/hugo-learn.js?1755071919"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1755673316"></script>
+    <script src="/js/learn.js?1755673316"></script>
+    <script src="/js/hugo-learn.js?1755673316"></script>
 
-    <link href="/mermaid/mermaid.css?1755071919" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1755071919"></script>
+    <link href="/mermaid/mermaid.css?1755673316" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1755673316"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

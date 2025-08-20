@@ -1,5 +1,5 @@
 ---
-title : "Tạo S3 Bucket"
+title : "Tạo Direct"
 date :  "2025-08-12T00:00:00+07:00"
 weight : 2 
 chapter : false
@@ -8,45 +8,20 @@ pre : " <b> 4.2 </b> "
 
 
 
-### 1. Tạo **S3 Bucket**
+1. Ở Phần **AWS console** → Share **Direct Connection Console**.
+![](/images/3.connect/aws14.png)
+2.  Chọn **Create a connection**
+![](/images/3.connect/aws15.png)
+3. Chọn  **next**
+![](/images/3.connect/aws16.png)
 
-Vào **AWS Management Console** → **S3** → **Create bucket**.
-![](/images/4.s3/S3.png)
-
-**Cấu hình:**
-
-+ **Bucket name:** ``workshop-s3-gateway``
-(Tên này cần khớp với phần cấu hình Storage Gateway sau này.)
-
-+ AWS Region: **Asia Pacific (Singapore) ap-southeast-1** (trùng region của Storage Gateway).
-
-+ **Bucket type** chọn **General purpose**.
-
-+ **Object Ownership** chọn **Bucket owner enforced (ACLs disabled)**.
-
-+ **Block Public Access** Bật **Block all public access** (khuyến nghị để an toàn).
-
-![](/images/4.s3/S31.png)
-
-+ **Versioning** chọn **Disable** (trừ khi muốn lưu nhiều phiên bản).
-
-+ **Bucket Key** chọn **Enable.**
-
-+ Bấm **Create bucket**.
-
-![](/images/4.s3/S32.png)
-
-### 2. Tạo File Share
-1. Quay lại Storage Gateway → chọn gateway Workshop-S3-Gateway.
-
-+ Chọn vào **WS-SG** sau đó ấn vào **Create file share**.
-
-+ **Gateway:** `WS-SG`
-
-+ **Amazon S3 bucket** chọn **workshop-s3-gateway**.
-
-+ **Access protocol**: Chọn **NFS** hoặc **SMB** (Windows nên chọn **SMB**).
-
-+ Bấm **Create file share**.
-
-![](/images/4.s3/S33.png)
+. Chọn **Create**
+1. **10GBPS**
+2. **CDC Hume,canberra**
+3. **AARnet**
+4. **NeXTDC 52, Sydney, AUS**
+5. **AARnet**
+6. **Next**
+![](/images/3.connect/aws17.png)
+   . Chọn  **Create**
+    ![](/images/3.connect/aws18.png)

@@ -4,7 +4,7 @@ date :  "2025-08-12T00:00:00+07:00"
 weight : 1 
 chapter : false
 ---
-# File Server Migration với Storage Gateway và EFS
+# Hybrid Cloud Architecture với AWS Outposts
 
 ### Tổng quan
 

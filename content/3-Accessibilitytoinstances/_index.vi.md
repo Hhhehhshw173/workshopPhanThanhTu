@@ -1,43 +1,26 @@
 ---
-title : "Tạo AWS Storage Gateway"
+title : "Tạo Bangr Route"
 date :  "2025-08-12T00:00:00+07:00"
 weight : 3 
 chapter : false
 pre : " <b> 3. </b> "
 ---
-1. Vào **AWS Storage Gateway → Create gateway**.
+### 1. Tạo  Route 
 
-![](/images/3.connect/Gateway3.png)
+1. In The **AWS Console** → Tìm **Route** → **Create Route**.
+2. Chọn **Route**.
 
-2.  Đặt tên: `WS-SG`
-
- Chọn:
-   - Gateway type: **Amazon S3 File Gateway**
-   - Host platform: **Amazon EC2** hoặc on-premises VM.
-
-![](/images/3.connect/gateway.png)
-
-3. Chọn **VPC/Subnet** giống EFS và S3.
-4. Lấy **Activation Key** → **Activate Gateway**.
+![](/images/3.connect/aws6.png)
 
 
-![](/images/3.connect/Gateway2.png)
+1. chọn **Route table**
+2. chọn **create Route**
 
-6. Connect to AWS Gateway connection options
+![](/images/3.connect/aws7.png)
 
-+ Chọn **IP address**.
+1. Chọn **Route** Đặt tên là **workshop**
+2. điền VPC
+3. chọn **Create Route**
 
-+ **Endpoint options**: chọn **Publicly accessible**: cho phép Storage Gateway giao tiếp với AWS qua internet.
-
-
-+ Nhấn **Next** để sang bước tiếp theo.
-
-![](/images/3.connect/Gateway4.png)
-
-7. Ở bước tiếp theo kiểm tra và chọn **Activate gateway**
-8. Bước 4 **Configure gateway**
-
-+ **CloudWatch log group** chọn **Create a new log group**
-+ **CloudWatch alarms** chọn **Create Storage Getaway's recommended alarms**
-+ Ấn **Configure**
-![](/images/3.connect/Gateway5.png)
+![](/images/3.connect/aws8.png)
+  

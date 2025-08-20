@@ -12,21 +12,21 @@
     <title>Tạo AMAZON EFS :: AWS System Manager</title>
 
     
-    <link href="/css/nucleus.css?1755069802" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1755069802" rel="stylesheet">
-    <link href="/css/hybrid.css?1755069802" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1755069802" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1755069802" rel="stylesheet">
-    <link href="/css/auto-complete.css?1755069802" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1755069802" rel="stylesheet">
-    <link href="/css/theme.css?1755069802" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1755069802" rel="stylesheet">
+    <link href="/css/nucleus.css?1755672487" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1755672487" rel="stylesheet">
+    <link href="/css/hybrid.css?1755672487" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1755672487" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1755672487" rel="stylesheet">
+    <link href="/css/auto-complete.css?1755672487" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1755672487" rel="stylesheet">
+    <link href="/css/theme.css?1755672487" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1755672487" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1755069802" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1755672487" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1755069802"></script>
+    <script src="/js/jquery-3.3.1.min.js?1755672487"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1755069802"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1755069802"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1755672487"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1755672487"></script>
 <script type="text/javascript">
     
         var baseurl = "\/\/localhost:1313\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1755069802"></script>
+<script type="text/javascript" src="/js/search.js?1755672487"></script>
 
     
   </div>
@@ -139,13 +139,13 @@
  
   
     
-    <li data-nav-id="/vi/2-prerequiste/2.1-createec2/" title="Tạo VPC và EC2" class="dd-item 
+    <li data-nav-id="/vi/2-prerequiste/2.1-createec2/" title="Tạo VPC" class="dd-item 
         
         
         
         ">
       <a href="/vi/2-prerequiste/2.1-createec2/">
-           <b> 2.1 </b> Tạo VPC và EC2
+           <b> 2.1 </b> Tạo VPC
           
             <i class="fas fa-check read-icon"></i>
           
@@ -167,13 +167,13 @@
  
   
     
-    <li data-nav-id="/vi/2-prerequiste/2.2-createiamrole/" title="Tạo IAM Role" class="dd-item 
+    <li data-nav-id="/vi/2-prerequiste/2.2-createiamrole/" title="Tạo Subnet" class="dd-item 
         
         
         
         ">
       <a href="/vi/2-prerequiste/2.2-createiamrole/">
-           <b> 2.2 </b> Tạo IAM Role
+           <b> 2.2 </b> Tạo Subnet
           
             <i class="fas fa-check read-icon"></i>
           
@@ -202,13 +202,13 @@
  
   
     
-    <li data-nav-id="/vi/3-accessibilitytoinstances/" title="Tạo AWS Storage Gateway" class="dd-item 
+    <li data-nav-id="/vi/3-accessibilitytoinstances/" title="Tạo Bangr Route" class="dd-item 
         
         
         
         ">
       <a href="/vi/3-accessibilitytoinstances/">
-           <b> 3. </b> Tạo AWS Storage Gateway
+           <b> 3. </b> Tạo Bangr Route
           
             <i class="fas fa-check read-icon"></i>
           
@@ -571,38 +571,25 @@
 
 
 	<ol>
-<li>Tìm và chọn vào <strong>EFS</strong> -&gt;  <strong>Create file system</strong></li>
+<li>Vào <strong>PVC</strong> → Tìm <strong>Site to - Site VPN connections</strong> → <strong>Create VPN connection</strong>.</li>
 </ol>
-<p><img src="/images/4.s3/EFS1.png" alt=""></p>
-<ol start="2">
-<li>Đặt tên <code>Workshop-EFS</code></li>
+<p><img src="/images/3.connect/aws9.png" alt=""></p>
+<ol>
+<li>
+<p>Ở phần Name Tag <strong>WorkShop</strong></p>
+</li>
+<li>
+<p>Ở phần Virtual private type <strong>vgw-Da2e741dad32DEb99</strong></p>
+</li>
+<li>
+<p>Ở phần Customer gateway ID<strong>vgw-Da2e741dad32DEb99</strong>
+<img src="/images/3.connect/aws12.png" alt=""></p>
+</li>
+<li>
+<p>chọn <strong>Create VPN connection</strong></p>
+</li>
 </ol>
-<ul>
-<li>Chọn VPC Wordshop của bạn: <strong>Workshop-VPC</strong></li>
-<li>Nhấn vào <strong>Customize</strong></li>
-</ul>
-<p><img src="/images/4.s3/EFS2.png" alt=""></p>
-<ol start="3">
-<li>Ở bước 1:</li>
-</ol>
-<ul>
-<li><strong>File system type</strong> chọn <strong>Regional</strong></li>
-<li><strong>Transition into IA</strong> chọn <strong>30 days</strong></li>
-<li><strong>Transition into Archive</strong> chọn <strong>None</strong></li>
-<li><strong>Throughput mode</strong> chọn <strong>Bursting</strong>.</li>
-<li>Bấm <strong>Next</strong></li>
-</ul>
-<p><img src="/images/4.s3/EFS3.png" alt=""></p>
-<p>Bước 2: <strong>Network Access:</strong></p>
-<ul>
-<li>Chọn VPC: Workshop-VPC</li>
-<li>Tạo Mount Target cho <strong>ap-southeast-1a</strong> với subnet tương ứng.</li>
-<li>Gắn Security Group mở port 2049.</li>
-</ul>
-<p><img src="/images/4.s3/EFS4.png" alt=""></p>
-<p>Bước 3. <strong>File system policy</strong>: để mặc định và bấm <strong>Next</strong></p>
-<p>Bước 4. <strong>Review and Create</strong> kiểm tra rồi bấm <strong>Create file system</strong>.</p>
-<p><img src="/images/4.s3/EFS5.png" alt=""></p>
+<p><img src="/images/3.connect/aws13.png" alt=""></p>
 
 
 
@@ -848,19 +835,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1755069802"></script>
-    <script src="/js/perfect-scrollbar.min.js?1755069802"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1755069802"></script>
-    <script src="/js/jquery.sticky.js?1755069802"></script>
-    <script src="/js/featherlight.min.js?1755069802"></script>
-    <script src="/js/highlight.pack.js?1755069802"></script>
+    <script src="/js/clipboard.min.js?1755672487"></script>
+    <script src="/js/perfect-scrollbar.min.js?1755672487"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1755672487"></script>
+    <script src="/js/jquery.sticky.js?1755672487"></script>
+    <script src="/js/featherlight.min.js?1755672487"></script>
+    <script src="/js/highlight.pack.js?1755672487"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1755069802"></script>
-    <script src="/js/learn.js?1755069802"></script>
-    <script src="/js/hugo-learn.js?1755069802"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1755672487"></script>
+    <script src="/js/learn.js?1755672487"></script>
+    <script src="/js/hugo-learn.js?1755672487"></script>
 
-    <link href="/mermaid/mermaid.css?1755069802" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1755069802"></script>
+    <link href="/mermaid/mermaid.css?1755672487" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1755672487"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

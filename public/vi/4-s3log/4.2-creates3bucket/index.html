@@ -9,24 +9,24 @@
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
 
-    <title>Tạo S3 Bucket :: AWS System Manager</title>
+    <title>Tạo Direct :: AWS System Manager</title>
 
     
-    <link href="/css/nucleus.css?1755069802" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1755069802" rel="stylesheet">
-    <link href="/css/hybrid.css?1755069802" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1755069802" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1755069802" rel="stylesheet">
-    <link href="/css/auto-complete.css?1755069802" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1755069802" rel="stylesheet">
-    <link href="/css/theme.css?1755069802" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1755069802" rel="stylesheet">
+    <link href="/css/nucleus.css?1755673157" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1755673157" rel="stylesheet">
+    <link href="/css/hybrid.css?1755673157" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1755673157" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1755673157" rel="stylesheet">
+    <link href="/css/auto-complete.css?1755673157" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1755673157" rel="stylesheet">
+    <link href="/css/theme.css?1755673157" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1755673157" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1755069802" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1755673157" rel="stylesheet">
     
     
 
-    <script src="/js/jquery-3.3.1.min.js?1755069802"></script>
+    <script src="/js/jquery-3.3.1.min.js?1755673157"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1755069802"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1755069802"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1755673157"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1755673157"></script>
 <script type="text/javascript">
     
         var baseurl = "\/\/localhost:1313\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1755069802"></script>
+<script type="text/javascript" src="/js/search.js?1755673157"></script>
 
     
   </div>
@@ -139,13 +139,13 @@
  
   
     
-    <li data-nav-id="/vi/2-prerequiste/2.1-createec2/" title="Tạo VPC và EC2" class="dd-item 
+    <li data-nav-id="/vi/2-prerequiste/2.1-createec2/" title="Tạo VPC" class="dd-item 
         
         
         
         ">
       <a href="/vi/2-prerequiste/2.1-createec2/">
-           <b> 2.1 </b> Tạo VPC và EC2
+           <b> 2.1 </b> Tạo VPC
           
             <i class="fas fa-check read-icon"></i>
           
@@ -167,13 +167,13 @@
  
   
     
-    <li data-nav-id="/vi/2-prerequiste/2.2-createiamrole/" title="Tạo IAM Role" class="dd-item 
+    <li data-nav-id="/vi/2-prerequiste/2.2-createiamrole/" title="Tạo Subnet" class="dd-item 
         
         
         
         ">
       <a href="/vi/2-prerequiste/2.2-createiamrole/">
-           <b> 2.2 </b> Tạo IAM Role
+           <b> 2.2 </b> Tạo Subnet
           
             <i class="fas fa-check read-icon"></i>
           
@@ -202,13 +202,13 @@
  
   
     
-    <li data-nav-id="/vi/3-accessibilitytoinstances/" title="Tạo AWS Storage Gateway" class="dd-item 
+    <li data-nav-id="/vi/3-accessibilitytoinstances/" title="Tạo Bangr Route" class="dd-item 
         
         
         
         ">
       <a href="/vi/3-accessibilitytoinstances/">
-           <b> 3. </b> Tạo AWS Storage Gateway
+           <b> 3. </b> Tạo Bangr Route
           
             <i class="fas fa-check read-icon"></i>
           
@@ -287,13 +287,13 @@
  
   
     
-    <li data-nav-id="/vi/4-s3log/4.2-creates3bucket/" title="Tạo S3 Bucket" class="dd-item 
+    <li data-nav-id="/vi/4-s3log/4.2-creates3bucket/" title="Tạo Direct" class="dd-item 
         
         active
         
         ">
       <a href="/vi/4-s3log/4.2-creates3bucket/">
-           <b> 4.2 </b> Tạo S3 Bucket
+           <b> 4.2 </b> Tạo Direct
           
             <i class="fas fa-check read-icon"></i>
           
@@ -533,7 +533,7 @@
             
           
           
-            <a href='/vi/'>PhamMinhHuy</a> > <a href='/vi/4-s3log/'>Tạo Amazon EFS và S3</a> > Tạo S3 Bucket
+            <a href='/vi/'>PhamMinhHuy</a> > <a href='/vi/4-s3log/'>Tạo Amazon EFS và S3</a> > Tạo Direct
           
         
           
@@ -546,16 +546,7 @@
                 
                     <div class="progress">
     <div class="wrapper">
-<nav id="TableOfContents">
-  <ul>
-    <li>
-      <ul>
-        <li><a href="#1-tao-s3-bucket">1. Tạo <strong>S3 Bucket</strong></a></li>
-        <li><a href="#2-tạo-file-share">2. Tạo File Share</a></li>
-      </ul>
-    </li>
-  </ul>
-</nav>
+<nav id="TableOfContents"></nav>
     </div>
 </div>
 
@@ -571,7 +562,7 @@
           
             <h1>
               
-              Tạo S3 Bucket
+              Tạo Direct
             </h1>
           
 
@@ -579,63 +570,26 @@
 
 
 
-	<h3 id="1-tao-s3-bucket">1. Tạo <strong>S3 Bucket</strong></h3>
-<p>Vào <strong>AWS Management Console</strong> → <strong>S3</strong> → <strong>Create bucket</strong>.
-<img src="/images/4.s3/S3.png" alt=""></p>
-<p><strong>Cấu hình:</strong></p>
-<ul>
-<li>
-<p><strong>Bucket name:</strong> <code>workshop-s3-gateway</code>
-(Tên này cần khớp với phần cấu hình Storage Gateway sau này.)</p>
-</li>
-<li>
-<p>AWS Region: <strong>Asia Pacific (Singapore) ap-southeast-1</strong> (trùng region của Storage Gateway).</p>
-</li>
-<li>
-<p><strong>Bucket type</strong> chọn <strong>General purpose</strong>.</p>
-</li>
-<li>
-<p><strong>Object Ownership</strong> chọn <strong>Bucket owner enforced (ACLs disabled)</strong>.</p>
-</li>
-<li>
-<p><strong>Block Public Access</strong> Bật <strong>Block all public access</strong> (khuyến nghị để an toàn).</p>
-</li>
-</ul>
-<p><img src="/images/4.s3/S31.png" alt=""></p>
-<ul>
-<li>
-<p><strong>Versioning</strong> chọn <strong>Disable</strong> (trừ khi muốn lưu nhiều phiên bản).</p>
-</li>
-<li>
-<p><strong>Bucket Key</strong> chọn <strong>Enable.</strong></p>
-</li>
-<li>
-<p>Bấm <strong>Create bucket</strong>.</p>
-</li>
-</ul>
-<p><img src="/images/4.s3/S32.png" alt=""></p>
-<h3 id="2-tạo-file-share">2. Tạo File Share</h3>
-<ol>
-<li>Quay lại Storage Gateway → chọn gateway Workshop-S3-Gateway.</li>
+	<ol>
+<li>Ở Phần <strong>AWS console</strong> → Share <strong>Direct Connection Console</strong>.
+<img src="/images/3.connect/aws14.png" alt=""></li>
+<li>Chọn <strong>Create a connection</strong>
+<img src="/images/3.connect/aws15.png" alt=""></li>
+<li>Chọn  <strong>next</strong>
+<img src="/images/3.connect/aws16.png" alt=""></li>
 </ol>
-<ul>
-<li>
-<p>Chọn vào <strong>WS-SG</strong> sau đó ấn vào <strong>Create file share</strong>.</p>
-</li>
-<li>
-<p><strong>Gateway:</strong> <code>WS-SG</code></p>
-</li>
-<li>
-<p><strong>Amazon S3 bucket</strong> chọn <strong>workshop-s3-gateway</strong>.</p>
-</li>
-<li>
-<p><strong>Access protocol</strong>: Chọn <strong>NFS</strong> hoặc <strong>SMB</strong> (Windows nên chọn <strong>SMB</strong>).</p>
-</li>
-<li>
-<p>Bấm <strong>Create file share</strong>.</p>
-</li>
-</ul>
-<p><img src="/images/4.s3/S33.png" alt=""></p>
+<p>. Chọn <strong>Create</strong></p>
+<ol>
+<li><strong>10GBPS</strong></li>
+<li><strong>CDC Hume,canberra</strong></li>
+<li><strong>AARnet</strong></li>
+<li><strong>NeXTDC 52, Sydney, AUS</strong></li>
+<li><strong>AARnet</strong></li>
+<li><strong>Next</strong>
+<img src="/images/3.connect/aws17.png" alt="">
+. Chọn  <strong>Create</strong>
+<img src="/images/3.connect/aws18.png" alt=""></li>
+</ol>
 
 
 
@@ -884,19 +838,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1755069802"></script>
-    <script src="/js/perfect-scrollbar.min.js?1755069802"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1755069802"></script>
-    <script src="/js/jquery.sticky.js?1755069802"></script>
-    <script src="/js/featherlight.min.js?1755069802"></script>
-    <script src="/js/highlight.pack.js?1755069802"></script>
+    <script src="/js/clipboard.min.js?1755673157"></script>
+    <script src="/js/perfect-scrollbar.min.js?1755673157"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1755673157"></script>
+    <script src="/js/jquery.sticky.js?1755673157"></script>
+    <script src="/js/featherlight.min.js?1755673157"></script>
+    <script src="/js/highlight.pack.js?1755673157"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1755069802"></script>
-    <script src="/js/learn.js?1755069802"></script>
-    <script src="/js/hugo-learn.js?1755069802"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1755673157"></script>
+    <script src="/js/learn.js?1755673157"></script>
+    <script src="/js/hugo-learn.js?1755673157"></script>
 
-    <link href="/mermaid/mermaid.css?1755069802" rel="stylesheet" />
-    <script src="/mermaid/mermaid.js?1755069802"></script>
+    <link href="/mermaid/mermaid.css?1755673157" rel="stylesheet" />
+    <script src="/mermaid/mermaid.js?1755673157"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

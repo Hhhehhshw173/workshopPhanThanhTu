@@ -1,40 +1,23 @@
 ---
-title: "Create AMAZON EFS"
+title: "Create  VPN connections"
 date: "2025-08-12T00:00:00+07:00"
 weight: 1
 chapter: false
 pre: " <b> 4.1 </b> "
 ---
 
-1. Search for and select **EFS** -> **Create file system**
+1. At The **PVC** → Share **Site to - Site VPN connections** → **Create VPN connection**.
 
-![](/images/4.s3/EFS1.png)
 
-2. Name it `Workshop-EFS`  
-+ Select your Workshop VPC: **Workshop-VPC**  
-+ Click **Customize**
+![](/images/3.connect/aws9.png)
 
-![](/images/4.s3/EFS2.png)
 
-3. Step 1:  
-+ **File system type**: select **Regional**  
-+ **Transition into IA**: select **30 days**  
-+ **Transition into Archive**: select **None**  
-+ **Throughput mode**: select **Bursting**  
-+ Click **Next**
+1. At the Name Tag **WorkShop**
+2.  At the Virtual private type **vgw-Da2e741dad32DEb99**
+3.  At the Customer gateway ID**vgw-Da2e741dad32DEb99**
+![](/images/3.connect/aws12.png)
 
-![](/images/4.s3/EFS3.png)
+3. At The **Create VPN connection**
 
-Step 2: **Network Access:**  
-
-+ Select VPC: Workshop-VPC  
-+ Create Mount Target for **ap-southeast-1a** with corresponding subnet  
-+ Attach Security Group allowing port 2049  
-
-![](/images/4.s3/EFS4.png)
-
-Step 3: **File system policy**: keep default and click **Next**
-
-Step 4: **Review and Create**: review settings and click **Create file system**
-
-![](/images/4.s3/EFS5.png)
+![](/images/3.connect/aws13.png)
+  

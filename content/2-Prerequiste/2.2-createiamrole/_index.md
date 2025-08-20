@@ -6,21 +6,21 @@ chapter : false
 pre : " <b> 2.2 </b> "
 ---
 
-1. Chọn **Subnets**.
-2. chọn **Create subnet**
+1. Click **Subnets**.
+2. Click**Create subnet**
 
 
 ![](/images/3.connect/aws3.png)
 
 
-1. chọn **VPC**
-2. chọn **create VPC**
+1. Click**VPC**
+2. Click **create VPC**
 
 ![](/images/3.connect/aws1.png)
 
-1. Chọn **VPC only** Đặt tên là **workshop**
-2. điền IPv4 **10.0.0.0/16**
-3. chọn **Create VPC**
+1.Click **VPC only** Đặt tên là **workshop**
+2. Click IPv4 **10.0.0.0/16**
+3. Click**Create VPC**
 
 ![](/images/3.connect/aws2.png)
   

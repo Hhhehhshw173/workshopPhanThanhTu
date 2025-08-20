@@ -4,28 +4,28 @@
 	"title": "Giới thiệu",
 	"tags": [],
 	"description": "",
-	"content": "AWS Storage Gateway là dịch vụ giúp kết nối môi trường on-premises với đám mây AWS một cách dễ dàng và an toàn. Qua đó, bạn có thể mở rộng hoặc di chuyển lưu trữ file lên AWS mà không làm gián đoạn hoạt động hiện tại.\nTrong Workshop này, bạn sẽ học cách:\nThiết lập File Gateway để đồng bộ dữ liệu file lên Amazon S3. Mount file share trên máy chủ tại chỗ hoặc EC2 để truy cập dữ liệu trực tiếp. Tận dụng Amazon EFS như giải pháp lưu trữ file linh hoạt, mở rộng trong AWS. Giám sát hệ thống qua Amazon CloudWatch để đảm bảo hoạt động ổn định. Lợi ích của việc sử dụng Storage Gateway và EFS:\nGiữ nguyên quy trình làm việc hiện tại nhưng mở rộng khả năng lưu trữ trên đám mây. Tăng tính bảo mật và quản lý tập trung bằng AWS IAM và CloudWatch. Giảm chi phí và tăng hiệu quả quản lý dữ liệu. Qua Workshop, bạn sẽ có kiến thức thực tiễn để triển khai giải pháp lưu trữ file hiện đại, hiệu quả và an toàn trên nền tảng AWS.\n"
+	"content": "Hệ thống web động hiện tại đang phải đối mặt với tình trạng lưu lượng truy cập tăng đột biến gấp 10 lần, dẫn đến nguy cơ quá tải máy chủ, tốc độ tải chậm và chi phí vận hành cao. Đề tài này hướng tới việc hiện đại hóa kiến trúc bằng cách ứng dụng các dịch vụ AWS như:\nAmazon EC2: Cung cấp hạ tầng máy chủ ảo linh hoạt, dễ mở rộng theo nhu cầu.\nAmazon CloudFront: Mạng phân phối nội dung (CDN) giúp giảm tải trực tiếp cho EC2, tăng tốc độ phân phối nội dung toàn cầu.\nAWS Certificate Manager (ACM): Cung cấp chứng chỉ SSL/TLS miễn phí, đảm bảo kết nối an toàn mà không tốn chi phí quản lý thủ công.\nMục tiêu:\nTăng khả năng xử lý gấp 10 lần lưu lượng truy cập.\nGiảm chi phí vận hành 40% thông qua tối ưu hóa tài nguyên và sử dụng CDN.\nĐảm bảo bảo mật, tính sẵn sàng cao và trải nghiệm người dùng tốt hơn.\n"
 },
 {
 	"uri": "//localhost:1313/vi/",
 	"title": "PhamMinhHuy",
 	"tags": [],
 	"description": "",
-	"content": "File Server Migration với Storage Gateway và EFS Tổng quan Trong bài lab này, chúng ta sẽ thực hiện di chuyển dữ liệu từ hệ thống file server truyền thống (on-premises) lên nền tảng đám mây AWS bằng cách sử dụng AWS Storage Gateway kết hợp với Amazon EFS và Amazon S3. Việc này giúp tận dụng ưu điểm của đám mây như khả năng mở rộng linh hoạt, bảo mật cao và dễ dàng quản lý dữ liệu.\nBạn sẽ học cách:\nTriển khai và cấu hình AWS Storage Gateway dưới dạng File Gateway. Tạo và cấu hình Amazon EFS để lưu trữ dữ liệu file system dạng mạng. Kết nối máy chủ on-premises hoặc EC2 với Storage Gateway qua giao thức NFS/SMB. Đồng bộ dữ liệu tự động giữa on-premises và AWS S3/EFS. Kiểm thử và giám sát quá trình đồng bộ dữ liệu. Mục tiêu bài lab Hiểu rõ kiến trúc và cách hoạt động của Storage Gateway và EFS. Thực hành cấu hình môi trường AWS phù hợp cho file server migration. Đảm bảo dữ liệu được đồng bộ an toàn và hiệu quả từ on-premises lên đám mây. Áp dụng các kỹ thuật giám sát và quản lý dữ liệu sử dụng CloudWatch. Nội dung Giới thiệu Chuẩn bị môi trường Lab Tạo AWS Storage Gateway Tạo Amazon EFS và S3 Mount File Share trên máy on-premises và kiểm thử đồng bộ Kiểm thử Dọn dẹp tài nguyên "
+	"content": "Hybrid Cloud Architecture với AWS Outposts Tổng quan Trong bài lab này, chúng ta sẽ thực hiện di chuyển dữ liệu từ hệ thống file server truyền thống (on-premises) lên nền tảng đám mây AWS bằng cách sử dụng AWS Storage Gateway kết hợp với Amazon EFS và Amazon S3. Việc này giúp tận dụng ưu điểm của đám mây như khả năng mở rộng linh hoạt, bảo mật cao và dễ dàng quản lý dữ liệu.\nBạn sẽ học cách:\nTriển khai và cấu hình AWS Storage Gateway dưới dạng File Gateway. Tạo và cấu hình Amazon EFS để lưu trữ dữ liệu file system dạng mạng. Kết nối máy chủ on-premises hoặc EC2 với Storage Gateway qua giao thức NFS/SMB. Đồng bộ dữ liệu tự động giữa on-premises và AWS S3/EFS. Kiểm thử và giám sát quá trình đồng bộ dữ liệu. Mục tiêu bài lab Hiểu rõ kiến trúc và cách hoạt động của Storage Gateway và EFS. Thực hành cấu hình môi trường AWS phù hợp cho file server migration. Đảm bảo dữ liệu được đồng bộ an toàn và hiệu quả từ on-premises lên đám mây. Áp dụng các kỹ thuật giám sát và quản lý dữ liệu sử dụng CloudWatch. Nội dung Giới thiệu Chuẩn bị môi trường Lab Tạo AWS Storage Gateway Tạo Amazon EFS và S3 Mount File Share trên máy on-premises và kiểm thử đồng bộ Kiểm thử Dọn dẹp tài nguyên "
 },
 {
 	"uri": "//localhost:1313/vi/4-s3log/4.1-updateiamrole/",
 	"title": "Tạo AMAZON EFS",
 	"tags": [],
 	"description": "",
-	"content": " Tìm và chọn vào EFS -\u0026gt; Create file system Đặt tên Workshop-EFS Chọn VPC Wordshop của bạn: Workshop-VPC Nhấn vào Customize Ở bước 1: File system type chọn Regional Transition into IA chọn 30 days Transition into Archive chọn None Throughput mode chọn Bursting. Bấm Next Bước 2: Network Access:\nChọn VPC: Workshop-VPC Tạo Mount Target cho ap-southeast-1a với subnet tương ứng. Gắn Security Group mở port 2049. Bước 3. File system policy: để mặc định và bấm Next\nBước 4. Review and Create kiểm tra rồi bấm Create file system.\n"
+	"content": " Vào PVC → Tìm Site to - Site VPN connections → Create VPN connection. Ở phần Name Tag WorkShop\nỞ phần Virtual private type vgw-Da2e741dad32DEb99\nỞ phần Customer gateway IDvgw-Da2e741dad32DEb99 chọn Create VPN connection\n"
 },
 {
 	"uri": "//localhost:1313/vi/2-prerequiste/2.1-createec2/",
-	"title": "Tạo VPC và EC2",
+	"title": "Tạo VPC",
 	"tags": [],
 	"description": "",
-	"content": "1. Tạo VPC 1.Vào AWS Console → Tìm VPC → Create VPC.\nChọn VPC only.\nNhập:\nIPv4 CIDR block: 10.0.0.0/16 Name tag: Workshop-VPC Bấm Create VPC. Trong menu VPC, chọn Subnets → Create subnet: Name: Public-Subnet VPC: Workshop-VPC AZ: Chọn bất kỳ CIDR block: 10.0.1.0/24 Bấm Add new subnet:\nName: Private-Subnet CIDR block: 10.0.2.0/24 Bấm Create subnet.\nVào Internet Gateways → Create internet gateway: Name: Workshop-IGW Bấm Create. Chọn Attach to VPC → Workshop-VPC. Vào Route tables: Chọn route table của Public-Subnet → Edit routes → Add route Destination: 0.0.0.0/0 Target: Chọn Internet Gateway → Workshop-IGW. 2. Tạo EC2 Vào EC2 → Launch instance: Name: Workshop-EC2. AMI: Chọn Amazon Linux 2023 (kernel-6.1). Instance type: t2.micro (Free tier). Key pair: Chọn key pair có sẵn hoặc tạo mới (để SSH vào). Network settings:\nVPC: Chọn VPC mà bạn đã tạo. Subnet: Chọn Public Subnet (để SSH và tải gói dễ). Auto-assign public IP: Enable. Security Group:\nTạo mới hoặc chọn sẵn, cần mở ít nhất:\nSSH: TCP 22 (cho phép từ IP của bạn) NFS TCP 2049 inbound từ VPC hoặc IP bạn Nhấn Launch instance.\nNội dung Tạo VPC và EC2 Tạo IAM Role "
+	"content": "1. Tạo VPC Vào AWS Console → Tìm VPC → Create VPC. Chọn VPC only. chọn VPC chọn create VPC Chọn VPC only Đặt tên là workshop điền IPv4 10.0.0.0/16 chọn Create VPC Nội dung Tạo VPC Tạo Subnet "
 },
 {
 	"uri": "//localhost:1313/vi/2-prerequiste/",
@@ -35,32 +35,32 @@
 	"content": "Tổng quan kiến trúc sau khi các bạn hoàn tất bước này sẽ như sau:\nNội dung Tạo VPC và EC2 Tạo IAM Role "
 },
 {
-	"uri": "//localhost:1313/vi/2-prerequiste/2.2-createiamrole/",
-	"title": "Tạo IAM Role",
+	"uri": "//localhost:1313/vi/4-s3log/4.2-creates3bucket/",
+	"title": "Tạo Direct",
 	"tags": [],
 	"description": "",
-	"content": "1. Tạo IAM Role Vào IAM (Identity and Access Management).\nChọn Roles \u0026gt; Create role.\nChọn loại Trusted entity là AWS service.\nChọn use case là EC2 rồi nhấn Next\nTìm kiếm và chọn policy có tên AmazonS3FullAccess. Nhấn Next.\nNhấn Next: Review.\nĐặt tên role EC2S3AccessRole.\nNhấn Create role.\n2. Gán IAM Role vào EC2 Instance Vào EC2 console.\nChọn Instances \u0026gt; Chọn instance bạn đang dùng.\nChọn tab Actions \u0026gt; Security \u0026gt; Modify IAM Role.\nChọn role bạn vừa tạo EC2S3AccessRole\nNhấn Save.\n3. Kết nối SSH: ssh -i mykey.pem ec2-user@\u0026lt;Public-IP\u0026gt; Public-IP là địa chỉ IP công khai của máy chủ EC2 bạn đang kết nối. mykey.pem là khóa bạn đã sử dụng hoặc tạo EC2.\nCài Samba (mô phỏng file server SMB):\nsudo yum update -y\rsudo yum install samba samba-client -y\rsudo mkdir /srv/files\rsudo dd if=/dev/zero of=/srv/files/testfile1 bs=1M count=50\rsudo dd if=/dev/zero of=/srv/files/testfile2 bs=1M count=100\rNội dung Tạo VPC và EC2 Tạo IAM Role "
+	"content": " Ở Phần AWS console → Share Direct Connection Console. Chọn Create a connection Chọn next . Chọn Create\n10GBPS CDC Hume,canberra AARnet NeXTDC 52, Sydney, AUS AARnet Next . Chọn Create "
 },
 {
-	"uri": "//localhost:1313/vi/4-s3log/4.2-creates3bucket/",
-	"title": "Tạo S3 Bucket",
+	"uri": "//localhost:1313/vi/2-prerequiste/2.2-createiamrole/",
+	"title": "Tạo Subnet",
 	"tags": [],
 	"description": "",
-	"content": "1. Tạo S3 Bucket Vào AWS Management Console → S3 → Create bucket. Cấu hình:\nBucket name: workshop-s3-gateway (Tên này cần khớp với phần cấu hình Storage Gateway sau này.)\nAWS Region: Asia Pacific (Singapore) ap-southeast-1 (trùng region của Storage Gateway).\nBucket type chọn General purpose.\nObject Ownership chọn Bucket owner enforced (ACLs disabled).\nBlock Public Access Bật Block all public access (khuyến nghị để an toàn).\nVersioning chọn Disable (trừ khi muốn lưu nhiều phiên bản).\nBucket Key chọn Enable.\nBấm Create bucket.\n2. Tạo File Share Quay lại Storage Gateway → chọn gateway Workshop-S3-Gateway. Chọn vào WS-SG sau đó ấn vào Create file share.\nGateway: WS-SG\nAmazon S3 bucket chọn workshop-s3-gateway.\nAccess protocol: Chọn NFS hoặc SMB (Windows nên chọn SMB).\nBấm Create file share.\n"
+	"content": " Chọn Subnets. chọn Create subnets Trong VPC VPC chọn create VPC Chọn VPC only Đặt tên là workshop điền IPv4 10.0.0.0/16 chọn Create VPC Nội dung Tạo VPC và EC2 Tạo IAM Role "
 },
 {
 	"uri": "//localhost:1313/vi/3-accessibilitytoinstances/",
-	"title": "Tạo AWS Storage Gateway",
+	"title": "Tạo Bangr Route",
 	"tags": [],
 	"description": "",
-	"content": " Vào AWS Storage Gateway → Create gateway. Đặt tên: WS-SG Chọn:\nGateway type: Amazon S3 File Gateway Host platform: Amazon EC2 hoặc on-premises VM. Chọn VPC/Subnet giống EFS và S3. Lấy Activation Key → Activate Gateway. Connect to AWS Gateway connection options Chọn IP address.\nEndpoint options: chọn Publicly accessible: cho phép Storage Gateway giao tiếp với AWS qua internet.\nNhấn Next để sang bước tiếp theo.\nỞ bước tiếp theo kiểm tra và chọn Activate gateway Bước 4 Configure gateway CloudWatch log group chọn Create a new log group CloudWatch alarms chọn Create Storage Getaway\u0026rsquo;s recommended alarms Ấn Configure "
+	"content": "1. Tạo Route In The AWS Console → Tìm Route → Create Route. Chọn Route. chọn Route table chọn create Route Chọn Route Đặt tên là workshop điền VPC chọn Create Route "
 },
 {
 	"uri": "//localhost:1313/vi/4-s3log/",
-	"title": "Tạo Amazon EFS và S3",
+	"title": "Tạo VPN connections and Direct",
 	"tags": [],
 	"description": "",
-	"content": "Nội dung: Tạo AMAZON EFS Tạo S3 Bucket "
+	"content": "Nội dung: Tạo VPN connections Tạo Direct "
 },
 {
 	"uri": "//localhost:1313/vi/5-portfwd/",
